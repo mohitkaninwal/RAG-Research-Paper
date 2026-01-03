@@ -1,0 +1,9 @@
+langchain
+fastapi
+uvicorn
+dotenv
+langchain-groq
+langchain-pinecone
+pinecone
+huggingface
+pypdf
